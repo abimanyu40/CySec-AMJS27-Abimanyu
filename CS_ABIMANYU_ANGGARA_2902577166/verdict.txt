@@ -1,0 +1,22 @@
+VERDICT : CONFIRMED COMPROMISED (True Positive)
+SEVERITY: HIGH / CRITICAL
+
+Workstation WKS-FIN-042 (192.168.10.57) terbukti 100% terkompromi melalui
+serangan Phishing + ClickFix Social Engineering + Custom Keylogger/Backdoor:
+
+1. Kompromi Akun (Terbukti)
+   - Kredensial SSO perusahaan milik aris.pramudya (password: Samudra#2025)
+     berhasil dicuri dalam bentuk plaintext.
+   - Akun BNI Internet Banking (ibank.bni.co.id) yang diakses pukul 14:41 WIB
+     berisiko tinggi ikut terkompromi karena keylogger masih aktif sepanjang sore.
+
+2. Kompromi Data / Eksfiltrasi (YA - Terbukti)
+   - Malware svchost.exe palsu aktif merekam ketikan dan judul window
+     (keylogging) serta telah mengekstrak minimal 10 batch data (seq 1-10) dari
+     Outlook, portal Rekon Finance, dan Excel finance-rekon.xlsx ke 38.134.189.93.
+
+3. Persistensi & Eskalasi Hak Akses (YA - Terbukti)
+   - Penyerang memiliki persistensi level SYSTEM lewat Scheduled Task
+     \Microsoft\Windows\UpdateHelper serta lubang firewall permanen
+     ("DeviceTrust Sync" inbound TCP port 6769).
+   - Berhasil karena user Finance memiliki hak Local Administrator.

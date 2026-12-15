@@ -1,0 +1,53 @@
+DAFTAR INDIKATOR KOMPROMI (IOC)
+
+1. IP Address
+   - 38.134.189.93
+     Ket: Server phishing, pengirim email phising (mail.rnicrosoft.com), host
+          payload, dan server C2.
+
+2. Domain
+   - rnicrosoft.com
+   - mail.rnicrosoft.com
+     Ket: Domain typosquatting (huruf 'r'+'n' meniru 'm' pada microsoft.com).
+
+3. URL
+   - http://rnicrosoft.com/benefit/claim?ref=HR-2025-03
+   - http://rnicrosoft.com/benefit/claim/submit
+   - http://rnicrosoft.com/portal/DeviceTrust-Setup.exe
+   - http://rnicrosoft.com/portal/verify-device.ps1
+   - http://rnicrosoft.com/portal/session.php?cn=WKS-FIN-042&v=1
+
+4. Email Phishing
+   - Pengirim   : HRD Benefit <benefit@rnicrosoft.com>
+   - Subject    : Klaim Benefit Kesehatan 2025 - Konfirmasi Diperlukan (Ref HR-2025-03)
+   - Message-ID : <20250311090041.7f3a@rnicrosoft.com>
+   - Mailer     : PHPMailer 6.8.1
+
+5. Port & Protokol C2
+   - TCP Port 6769 (Inbound ke workstation 192.168.10.57)
+   - Protokol JSON + Base64 ({"id":...,"op":"hello","v":1}, {"seq":...,"data":...}, {"ok":true})
+
+6. File & Path
+   - C:\users\aris.pramudya\Downloads\DeviceTrust-Setup.exe
+   - C:\users\aris.pramudya\AppData\Roaming\svchost.exe
+     Ket: Binary keylogger unsigned (1.315 bytes), menyamar sebagai svchost.exe.
+
+7. File Hash (DeviceTrust-Setup.exe / svchost.exe palsu, hasil dari PCAP #68)
+   - SHA-256 : 7fee9bd9bb1ec0ac3755faa08952fcd8fdce9b1653bbc5509f9de41dae57c254
+   - MD5     : 2f6b84c15ab9d328b92fa67b09df211a
+   Menggunakan perintah :
+   - Get-FileHash .\DeviceTrust-Setup.exe -Algorithm SHA256
+   - Get-FileHash .\DeviceTrust-Setup.exe -Algorithm MD5
+
+9. Persistence (Scheduled Task)
+   - Task Name : \Microsoft\Windows\UpdateHelper
+   - Trigger   : OnStart (SYSTEM)
+   - Target    : C:\users\aris.pramudya\AppData\Roaming\svchost.exe
+
+10. Firewall Rule
+    - Rule Name : "DeviceTrust Sync"
+    - Detail    : dir=in action=allow localport=6769 protocol=TCP
+                  program="C:\users\aris.pramudya\AppData\Roaming\svchost.exe"
+
+11. Prefetch Artifact
+    - SVCHOST.EXE-7C1D08EA.prefetch (run_count=1, last_run=2025-03-11 09:22:03)

@@ -29,10 +29,8 @@ step 4
        downloads_listing.csv
          1. DeviceTrust-Setup.exe,1315,2025-03-11 09:15:16
 
-
-
-                                
-
+Step 5
+    1. Setelah melihat traffic.pcap terdapat traffic no.56 pada jam 2025-03-11 09:14:01.18 yang menunujukkan pencurian data kredensial plaintext emp.id = aris_pramudya dan password = Samudra#2025
 
 2025-03-11 09:13:22.905 user menekan link phising 
     Indikator : 

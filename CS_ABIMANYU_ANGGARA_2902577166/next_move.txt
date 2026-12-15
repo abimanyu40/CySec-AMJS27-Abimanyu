@@ -1,0 +1,46 @@
+REKOMENDASI TINDAKAN SELANJUTNYA
+
+A. Segera (0 - 1 JAM)
+   1. Putuskan komputer WKS-FIN-042 (192.168.10.57) dari jaringan kantor dan
+      internet (lewat EDR atau cabut kabel LAN/Wi-Fi) agar penyerang tidak bisa
+      terhubung lagi.
+   2. Ganti password dan keluarkan (logout paksa) semua sesi aktif milik akun
+      aris.pramudya di sistem login kantor.
+   3. Blokir akses ke alamat penyerang di jaringan kantor (Firewall, Proxy, DNS):
+      IP 38.134.189.93, domain rnicrosoft.com, dan port 6769.
+   4. Minta aris.pramudya segera mengganti password/PIN BNI Internet Banking
+      lewat perangkat lain yang aman, serta mengecek mutasi rekening untuk
+      memastikan tidak ada transaksi mencurigakan.
+
+B. Threat hunting (1 - 24 JAM)
+   1. Periksa riwayat login akun aris.pramudya (di Office 365, server kantor,
+      dan File Server) sejak 11 Maret 2025 jam 09:14 WIB untuk memastikan
+      password yang dicuri belum dipakai oleh penyerang.
+   2. Cek server email kantor apakah ada karyawan lain yang
+      menerima email dari rnicrosoft.com atau IP 38.134.189.93. Jika ada, segera
+      hapus dari email mereka dan pastikan tidak ada yang mengklik linknya.
+   3. Periksa seluruh komputer karyawan lain untuk memastikan tidak ada yang ikut
+      terinfeksi, cari file dengan hash malware yang sama, jadwal otomatis
+      \Microsoft\Windows\UpdateHelper, aturan firewall "DeviceTrust Sync", atau
+      file svchost.exe di luar folder C:\Windows\System32.
+
+C. Recovery
+   1. Setelah semua bukti kejadian selesai disimpan, install ulang Windows secara
+      bersih pada komputer WKS-FIN-042 agar semua jejak program berbahaya dan
+      pengaturan yang diubah penyerang benar-benar hilang.
+
+D. Hardening
+   1. Cabut hak akses Administrator dari akun karyawan non-IT (termasuk Divisi
+      Finance), supaya karyawan hanya punya hak akses seperlunya untuk bekerja.
+   2. Ubah pengaturan EDR dari hanya mencatat laporan (report-only) menjadi
+      otomatis memblokir aktivitas mencurigakan (seperti PowerShell yang
+      mengunduh skrip dari internet, svchost.exe di folder tidak wajar, dan
+      perubahan firewall).
+   3. Tambahkan label peringatan [EXTERNAL] untuk email dari luar perusahaan.
+   4. Wajibkan verifikasi dua langkah (MFA/OTP) untuk semua login akun kantor.
+   5. Batasi penggunaan PowerShell bagi karyawan biasa agar tidak bisa
+      sembarangan menjalankan perintah/skrip dari internet, dan aktifkan
+      pencatatan riwayat perintah PowerShell.
+   6. Berikan edukasi keamanan (Security Awareness) rutin kepada karyawan agar
+      waspada terhadap email phishing dan tidak pernah menyalin perintah asing
+      ke PowerShell/CMD.
