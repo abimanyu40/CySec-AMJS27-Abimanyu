@@ -1,0 +1,22 @@
+Return-Path: <hrd@samudra.co.id>
+Received: from mx.samudra.co.id (mx.samudra.co.id [103.28.14.9]) by
+ WKS-FIN-042.samudra.local with ESMTPS id 4Yqaret; Mon, 10 Mar 2025 09:05:00
+ +0700
+Authentication-Results: mx.samudra.co.id; spf=pass (sender IP 103.28.14.9
+ authorized) smtp.mailfrom=samudra.co.id; dkim=pass; dmarc=pass
+ header.from=samudra.co.id
+From: HRD Samudra Finance <hrd@samudra.co.id>
+To: Aris Pramudya <aris.pramudya@samudra.co.id>
+Subject: Slip Gaji Maret 2025 tersedia
+Date: Mon, 10 Mar 2025 09:05:00 +0700
+Message-ID: <20250310090500@samudra.co.id>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Yth. Aris Pramudya,
+
+Slip gaji Maret 2025 sudah tersedia di portal HRD (login SSO seperti biasa).
+Unduh melalui menu Penggajian > Slip Gaji.
+
+HRD - PT Samudra Finance

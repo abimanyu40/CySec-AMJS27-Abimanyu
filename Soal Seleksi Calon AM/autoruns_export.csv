@@ -1,0 +1,6 @@
+category,entry,image,launch,signer,verified
+Task,\Microsoft\Edge\EdgeUpdate,C:\Program Files (x86)\Microsoft\EdgeUpdate\MicrosoftEdgeUpdateTaskMachineUA.exe,OnLogon (user),Microsoft Corporation,Verified
+Task,\Samudra\IT-AssetInventory,C:\Program Files\Samudra\AssetInventory.exe,Daily 02:00,PT Samudra Finance,Verified
+Task,\Microsoft\Windows\UpdateHelper,C:\Users\aris.pramudya\AppData\Roaming\svchost.exe,OnStart (SYSTEM),(unsigned),Not verified
+Run (HKCU),OneDrive,C:\Users\aris.pramudya\AppData\Local\Microsoft\OneDrive\OneDrive.exe,OnLogon (user),Microsoft Corporation,Verified
+Run (HKLM),SecurityHealth,C:\Windows\System32\SecurityHealthSystray.exe,OnLogon,Microsoft Corporation,Verified

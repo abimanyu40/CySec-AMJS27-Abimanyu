@@ -1,0 +1,5 @@
+timestamp,severity,type,process,detail,status
+2025-03-11 09:02:10,Info,Definition update,MsMpEng.exe,Engine 1.1.25030.5 / definisi 2.5.88,Completed
+2025-03-11 09:23:52,Medium,Policy: pembuatan scheduled task di luar baseline IT,schtasks.exe,"Task ""\Microsoft\Windows\UpdateHelper"" - image tidak bertanda tangan",Reported - no action (kebijakan report-only)
+2025-03-11 11:03:19,Info,Quick scan,MsMpEng.exe,"Selesai, tidak ada temuan",Completed
+2025-03-11 16:55:41,Info,Definition update,MsMpEng.exe,definisi 2.5.89,Completed

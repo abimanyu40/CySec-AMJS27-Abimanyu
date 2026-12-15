@@ -1,0 +1,22 @@
+Return-Path: <it-support@samudra.co.id>
+Received: from mx.samudra.co.id (mx.samudra.co.id [103.28.14.9]) by
+ WKS-FIN-042.samudra.local with ESMTPS id 4Yqrver; Mon, 10 Mar 2025 14:20:00
+ +0700
+Authentication-Results: mx.samudra.co.id; spf=pass (sender IP 103.28.14.9
+ authorized) smtp.mailfrom=samudra.co.id; dkim=pass; dmarc=pass
+ header.from=samudra.co.id
+From: IT Support <it-support@samudra.co.id>
+To: Aris Pramudya <aris.pramudya@samudra.co.id>
+Subject: Pemeliharaan server file FS01 (Sabtu 09:00-13:00)
+Date: Mon, 10 Mar 2025 14:20:00 +0700
+Message-ID: <20250310142000@samudra.co.id>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Yth. Pengguna,
+
+FS01 akan dilakukan pemeliharaan Sabtu 09:00-13:00.
+Drive Z: sementara tidak dapat diakses. Simpan pekerjaan sebelum jam tersebut.
+
+IT Support

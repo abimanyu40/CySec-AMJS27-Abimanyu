@@ -1,0 +1,33 @@
+Return-Path: <benefit@rnicrosoft.com>
+Received: from mx.samudra.co.id (mx.samudra.co.id [103.28.14.9]) by
+ WKS-FIN-042.samudra.local with ESMTPS id 4Yq2Zx1; Tue, 11 Mar 2025 09:00:38
+ +0700
+Received: from mail.rnicrosoft.com ([38.134.189.93]) by mx.samudra.co.id; Tue,
+ 11 Mar 2025 09:00:35 +0700
+Authentication-Results: mx.samudra.co.id; spf=softfail (sender IP
+ 38.134.189.93 not authorized for rnicrosoft.com)
+ smtp.mailfrom=rnicrosoft.com; dkim=none; dmarc=fail
+ header.from=rnicrosoft.com
+From: HRD Benefit <benefit@rnicrosoft.com>
+To: Aris Pramudya <aris.pramudya@samudra.co.id>
+Subject: Klaim Benefit Kesehatan 2025 - Konfirmasi Diperlukan (Ref HR-2025-03)
+Date: Tue, 11 Mar 2025 09:00:41 +0700
+Message-ID: <20250311090041.7f3a@rnicrosoft.com>
+X-Mailer: PHPMailer 6.8.1
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+MIME-Version: 1.0
+
+Yth. Bapak/Ibu Aris Pramudya,
+
+Berdasarkan data kepegawaian 2025, Anda terdaftar sebagai penerima benefit
+kesehatan dengan saldo klaim yang belum dicairkan sebesar Rp 2.450.000.
+Klaim akan kedaluwarsa pada 14 Maret 2025.
+
+Silakan konfirmasi melalui portal HRD:
+http://rnicrosoft.com/benefit/claim?ref=HR-2025-03
+
+Anda diminta menyiapkan verifikasi perangkat setelah login.
+
+Hormat kami,
+HRD - PT Samudra Finance
